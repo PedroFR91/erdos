@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+problems/779/results/pids.txt
+problems/779/results/*.err
+problems/779/results/verify_oeis.jsonl
+problems/779/results/verify_oeis.log
+gp_history.txt

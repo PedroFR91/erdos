@@ -1,0 +1,16 @@
+n=5304 witness=56737 base5=True tests=313 1402.2s
+n=5303 witness=59753 base5=True tests=533 2387.2s
+n=5301 witness=82963 base5=True tests=1996 8515.5s
+n=5308 witness=89519 base5=True tests=2454 10308.7s
+n=5305 witness=90227 base5=True tests=2493 10453.5s
+n=5306 witness=106627 base5=True tests=3569 14620.9s
+n=5307 witness=119851 base5=True tests=4309 17596.6s
+n=5309 witness=92377 base5=True tests=2640 10428.9s
+n=5311 witness=86029 base5=True tests=2246 8911.7s
+n=5314 witness=56767 base5=True tests=319 1211.3s
+n=5313 witness=67213 base5=True tests=997 3876.0s
+n=5312 witness=79669 base5=True tests=1800 7099.6s
+n=5310 witness=97327 base5=True tests=2939 11534.2s
+n=5302 witness=139661 base5=True tests=5570 22457.1s
+n=5315 witness=84751 base5=True tests=2155 8154.7s
+n=5320 witness=73609 base5=True tests=1447 5514.4s
