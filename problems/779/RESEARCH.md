@@ -79,3 +79,7 @@ Golomb 1981. Present it as a heuristic remark, not as a theorem or a claimed fir
   Primo → PARI, plus an independent Python ECPP-chain verifier with `--independent`). Tamper tests pass.
 - 2026-12-22: ECPP stopped at n = 576 (~40 min per n). All 575 certificates valid ⇒ #779 proved for 2 ≤ n ≤ 576.
   Search: 46 new values, contiguous 5301 ≤ n ≤ 5329.
+- 2026-12-22 (night): PC rebooted at 21:47 and killed the search (results up to then were saved;
+  in-flight n restart from scratch). Relaunched with 10 workers (ECPP no longer competes).
+  Search: 59 new values, contiguous 5301 ≤ n ≤ 5351, all PRP to bases 3 and 5, all < p_{n+1}^2.
+  Largest witness so far: a(5339) = 195751 (9007 PFGW tests, 11.6 h).

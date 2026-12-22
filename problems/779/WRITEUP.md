@@ -53,7 +53,7 @@ All numbers below are reproducible from the scripts in this folder; the current 
    For each n we find the **least prime witness** w(n): every prime p_n < p < w(n) has P + p proved
    composite (a factor ≤ 3·10⁶ from a sieve, or a failed Fermat test), and P + w(n) is a Fermat PRP
    to bases 3 and 5. Since w(n) < p_{n+1}², w(n) = a(n) as well. Table in `results/SUMMARY.md`
-   (46 values as of 2026-12-22, contiguous 5301 ≤ n ≤ 5329; the search continues). Script: `search.py`.
+   (59 values as of 2026-12-22, contiguous 5301 ≤ n ≤ 5351; the search continues). Script: `search.py`.
 
 4. **Size of the witness (polynomial-bound variant), numerically.** For all n with data
    (2 ≤ n ≤ 5300 and the new values): max w(n)/p_n = 7.150 (n = 1051), and w(n) ≤ n² for all

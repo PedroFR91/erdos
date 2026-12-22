@@ -44,3 +44,16 @@
 {"n": 5343, "p_n": 52259, "witness": 71161, "prp_base3": true, "prp_base5": true, "ratio_w_over_pn": 1.3617, "equals_fortunate": true, "pfgw_tests": 1254, "sieved": 449, "digits_P": 22588, "secs": 5319.5}
 {"n": 5347, "p_n": 52301, "witness": 77201, "prp_base3": true, "prp_base5": true, "ratio_w_over_pn": 1.4761, "equals_fortunate": true, "pfgw_tests": 1630, "sieved": 607, "digits_P": 22607, "secs": 8247.1}
 {"n": 5351, "p_n": 52363, "witness": 56821, "prp_base3": true, "prp_base5": true, "ratio_w_over_pn": 1.0851, "equals_fortunate": true, "pfgw_tests": 293, "sieved": 118, "digits_P": 22626, "secs": 1728.7}
+{"n": 5349, "p_n": 52321, "witness": 77141, "prp_base3": true, "prp_base5": true, "ratio_w_over_pn": 1.4744, "equals_fortunate": true, "pfgw_tests": 1591, "sieved": 639, "digits_P": 22616, "secs": 9052.8}
+{"n": 5353, "p_n": 52379, "witness": 64781, "prp_base3": true, "prp_base5": true, "ratio_w_over_pn": 1.2368, "equals_fortunate": true, "pfgw_tests": 811, "sieved": 311, "digits_P": 22635, "secs": 3467.7}
+{"n": 5354, "p_n": 52387, "witness": 59341, "prp_base3": true, "prp_base5": true, "ratio_w_over_pn": 1.1327, "equals_fortunate": true, "pfgw_tests": 463, "sieved": 180, "digits_P": 22640, "secs": 2164.8}
+{"n": 5330, "p_n": 52127, "witness": 221623, "prp_base3": true, "prp_base5": true, "ratio_w_over_pn": 4.2516, "equals_fortunate": true, "pfgw_tests": 10551, "sieved": 3865, "digits_P": 22527, "secs": 46244.4}
+{"n": 5345, "p_n": 52289, "witness": 114371, "prp_base3": true, "prp_base5": true, "ratio_w_over_pn": 2.1873, "equals_fortunate": true, "pfgw_tests": 4014, "sieved": 1462, "digits_P": 22597, "secs": 20002.0}
+{"n": 5356, "p_n": 52433, "witness": 76039, "prp_base3": true, "prp_base5": true, "ratio_w_over_pn": 1.4502, "equals_fortunate": true, "pfgw_tests": 1529, "sieved": 603, "digits_P": 22649, "secs": 6770.7}
+{"n": 5357, "p_n": 52453, "witness": 78823, "prp_base3": true, "prp_base5": true, "ratio_w_over_pn": 1.5027, "equals_fortunate": true, "pfgw_tests": 1741, "sieved": 634, "digits_P": 22654, "secs": 7462.3}
+{"n": 5350, "p_n": 52361, "witness": 136999, "prp_base3": true, "prp_base5": true, "ratio_w_over_pn": 2.6164, "equals_fortunate": true, "pfgw_tests": 5380, "sieved": 2031, "digits_P": 22621, "secs": 25977.0}
+{"n": 5355, "p_n": 52391, "witness": 95021, "prp_base3": true, "prp_base5": true, "ratio_w_over_pn": 1.8137, "equals_fortunate": true, "pfgw_tests": 2738, "sieved": 1067, "digits_P": 22645, "secs": 12283.3}
+{"n": 5358, "p_n": 52457, "witness": 70141, "prp_base3": true, "prp_base5": true, "ratio_w_over_pn": 1.3371, "equals_fortunate": true, "pfgw_tests": 1162, "sieved": 431, "digits_P": 22659, "secs": 5171.3}
+{"n": 5362, "p_n": 52517, "witness": 62683, "prp_base3": true, "prp_base5": true, "ratio_w_over_pn": 1.1936, "equals_fortunate": true, "pfgw_tests": 669, "sieved": 261, "digits_P": 22677, "secs": 3092.2}
+{"n": 5339, "p_n": 52223, "witness": 195751, "prp_base3": true, "prp_base5": true, "ratio_w_over_pn": 3.7484, "equals_fortunate": true, "pfgw_tests": 9007, "sieved": 3290, "digits_P": 22569, "secs": 41614.7}
+{"n": 5360, "p_n": 52501, "witness": 74779, "prp_base3": true, "prp_base5": true, "ratio_w_over_pn": 1.4243, "equals_fortunate": true, "pfgw_tests": 1471, "sieved": 544, "digits_P": 22668, "secs": 6730.1}
