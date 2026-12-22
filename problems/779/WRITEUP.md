@@ -2,6 +2,21 @@
 
 **Author:** PedroFR91 (with Claude Opus 5.5 as research assistant; see "Who did what").
 **Status claimed:** partial result (computational). This does **not** settle #779.
+**Review:** PARTIAL, erdosproblemaday.com, 2026-12-22 — https://erdosproblemaday.com/submission/hppg6d
+
+## Check the proofs in one command
+
+```
+python verify_certs.py
+```
+
+For every `certs/n<N>.primo` this checks that the certified number is exactly p_N# + a(N) with
+a(N) prime and p_N < a(N) < p_N#, and then validates the ECPP chain twice: with an independent
+~60-line Python/gmpy2 verifier (no PARI) and with PARI/GP `primecertisvalid` after converting the
+certificate back to PARI's format. Use `--pari` or `--python` for one check only. It prints the
+range of n proved and writes `results/verify_certs.jsonl`. Requirements: Python 3 + gmpy2, and `gp`
+on the PATH for the PARI check. Tampered certificates (altered T, J or W, or a certificate filed
+under the wrong n) are rejected by both checks.
 
 ## The problem
 
@@ -21,11 +36,12 @@ implies #779**, with p = a(n). #779 is weaker: it asks for some prime p, not for
 All numbers below are reproducible from the scripts in this folder; the current figures are in
 [`results/SUMMARY.md`](results/SUMMARY.md).
 
-1. **Proved for 2 ≤ n ≤ N_proved** (N_proved = 488 at the time of writing, still increasing).
+1. **Proved for 2 ≤ n ≤ N_proved** (**N_proved = 576**; certificate generation stopped there, at ~40 min per n).
    For each n we give p = a(n), check that p is prime and p_n < p < P, and give an
    **ECPP primality certificate** of P + p (PARI/GP 2.19.1 `primecert`, validated with
    `primecertisvalid`, exported in Primo format to `certs/n<N>.primo`). Largest certified
-   number: 1478 digits. Script: `ecpp_certify.py`.
+   number: 1793 digits. Script: `ecpp_certify.py`. All 575 certificates re-validated with
+   `verify_certs.py` (see above).
 
 2. **Independent re-check for 2 ≤ n ≤ 5300 (probable primes).** For each n, a(n) from the OEIS b-file is
    prime (exact), p_n < a(n) < P, and P + a(n) is a Fermat probable prime to bases 3 and 5
@@ -37,7 +53,7 @@ All numbers below are reproducible from the scripts in this folder; the current 
    For each n we find the **least prime witness** w(n): every prime p_n < p < w(n) has P + p proved
    composite (a factor ≤ 3·10⁶ from a sieve, or a failed Fermat test), and P + w(n) is a Fermat PRP
    to bases 3 and 5. Since w(n) < p_{n+1}², w(n) = a(n) as well. Table in `results/SUMMARY.md`
-   (16 values at the time of writing, contiguous 5301 ≤ n ≤ 5315). Script: `search.py`.
+   (46 values as of 2026-12-22, contiguous 5301 ≤ n ≤ 5329; the search continues). Script: `search.py`.
 
 4. **Size of the witness (polynomial-bound variant), numerically.** For all n with data
    (2 ≤ n ≤ 5300 and the new values): max w(n)/p_n = 7.150 (n = 1051), and w(n) ≤ n² for all
@@ -75,4 +91,5 @@ python verify_oeis_pfgw.py data/b005235.txt results/verify_oeis_pfgw.jsonl 7
 python search.py 5301 5600 results/search.jsonl 6
 python ecpp_certify.py 2 700 1 data/b005235.txt results/ecpp.jsonl
 python summarize.py
+python verify_certs.py
 ```

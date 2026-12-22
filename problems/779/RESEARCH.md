@@ -73,3 +73,9 @@ Golomb 1981. Present it as a heuristic remark, not as a theorem or a claimed fir
   p_n < a(n) < P, P + a(n) Fermat PRP base 3 and base 5; n < 15 exact). File: results/verify_oeis_pfgw.jsonl.
 - 2026-12-21: started overnight (BelowNormal priority): `search.py 5301 5600` (6 workers) and
   `ecpp_certify.py` for n = 2..700 (two processes, even/odd n → results/ecpp.jsonl, results/ecpp_odd.jsonl).
+- 2026-12-21 15:52: jobs killed by a session restart; relaunched detached via `start_jobs.ps1` (WMI).
+- 2026-12-22: submission hppg6d reviewed **PARTIAL** (they re-checked n = 30, 60, 100 themselves).
+  Asked for a one-command certificate check → `verify_certs.py` (PARI `primecertisvalid` after converting
+  Primo → PARI, plus an independent Python ECPP-chain verifier with `--independent`). Tamper tests pass.
+- 2026-12-22: ECPP stopped at n = 576 (~40 min per n). All 575 certificates valid ⇒ #779 proved for 2 ≤ n ≤ 576.
+  Search: 46 new values, contiguous 5301 ≤ n ≤ 5329.
