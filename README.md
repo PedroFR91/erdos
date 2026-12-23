@@ -9,7 +9,7 @@ Work on open Erdős problems ([erdosproblems.com](https://www.erdosproblems.com)
 | # | Topic | State | Folder |
 |---|---|---|---|
 | 779 | Deaconescu: p_n# + p prime for some prime p_n < p < p_n# | PARTIAL (reviewed) | [problems/779](problems/779) |
-| 242 | Erdős–Straus: 4/n = 1/x + 1/y + 1/z | verified n ≤ 10^18 (reproducible) | [problems/242](problems/242) |
+| 242 | Erdős–Straus: 4/n = 1/x + 1/y + 1/z | PARTIAL (reviewed): verified n ≤ 10^18, reproducible | [problems/242](problems/242) |
 
 ## Rules for this repo
 

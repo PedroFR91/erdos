@@ -1,5 +1,7 @@
 # Erdős #242 (Erdős–Straus): a reproducible verification up to 10^18
 
+**Review:** PARTIAL, erdosproblemaday.com, 2026-12-23 — https://erdosproblemaday.com/submission/hdv564 (tables, small cases and survivor certificates checked; four random sieve chunks reproduced exactly; the full sieve was not rerun by the reviewers).
+
 **Claim.** For every integer 2 < n ≤ 10^18 there are integers 0 < x < y < z with
 4/n = 1/x + 1/y + 1/z.
 
