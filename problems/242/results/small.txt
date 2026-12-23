@@ -1,0 +1,1 @@
+2 < n < 100000000: n=4 and all 5761454 odd primes verified (5041673 by identities, 719781 primes = 1 mod 24 by explicit decomposition) in 63s

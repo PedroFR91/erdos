@@ -1,0 +1,2 @@
+P 845746736122154689
+S chunk=1120 residues=134400..134520 NMAX=1000000000000000000 cand=134473145640 after_bits=275717758 below_direct=0 squares=47394 fermat_composite=10 prp=1 secs=17.9

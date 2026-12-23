@@ -5,3 +5,9 @@ problems/779/results/*.err
 problems/779/results/verify_oeis.jsonl
 problems/779/results/verify_oeis.log
 gp_history.txt
+problems/242/test_out/
+problems/242/cc_out/
+problems/242/*.obj
+problems/242/*.exe
+problems/242/results/sieve_1e18/*.part
+problems/242/ccl_out/
